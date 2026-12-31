@@ -35,8 +35,9 @@
 		<h2>What you put in</h2>
 		<p>
 			Glowed saves your name, your answers from setup, your promise and signature, your routine and
-			what you’ve done, your bookings, how you feel, your journal and your vision board. It uses
-			them to plan your days and show you how you’re doing, and for nothing else.
+			what you’ve done, your bookings, the days you’re away, how you feel, your journal and your
+			vision board. It uses them to plan your days and show you how you’re doing, and for nothing
+			else.
 		</p>
 		<p>
 			All of it is saved on your iPhone. If you back up your iPhone, Glowed is part of that backup,
